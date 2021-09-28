@@ -23,6 +23,10 @@ Numerada
 
 **Esta palabra esta en negrita por los asterixcos**
 Si solo pongo uno se ve *en cursiva*
-aa
+
+Imagen:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Image_created_with_a_mobile_phone.png/1280px-Image_created_with_a_mobile_phone.png)
-aa
+
+***
+Esto tiene    espacios
+***
