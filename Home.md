@@ -10,4 +10,4 @@ con una linea se cambia
 con dos espacios al final tambien
 
 
-                     espacios delante                 y entre     esto
+espacios delante                 y entre     esto
