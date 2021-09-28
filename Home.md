@@ -11,3 +11,12 @@ con dos espacios al final tambien
 
 
 espacios delante                 y entre     esto
+
+Lista:
+*uno
+*dos
+*tres
+Numerada
+ 1. EL uno
+2. El 2
+ 3.El tres
