@@ -20,3 +20,6 @@ Numerada
 1. EL uno
 2. El 2
 3. El tres
+
+** Ests palabra esta en negrita por los asterixcos**
+Si solo pongo uno se ve * en cursiva*
