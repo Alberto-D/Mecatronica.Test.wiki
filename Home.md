@@ -17,6 +17,6 @@ Lista:
 *dos
 *tres
 Numerada
- 1. EL uno
+1. EL uno
 2. El 2
- 3.El tres
+3. El tres
